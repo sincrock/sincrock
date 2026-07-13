@@ -1,81 +1,128 @@
-# Olá, eu sou o **Sincrock**! 👋
+# Olá, eu sou o **Rodrigo Gomes** (aka **sincrock**)! 👋
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Seniority-Tech%20Lead%20%7C%20Especialista%20I-blueviolet?style=for-the-badge&logo=gitbook&logoColor=white" alt="Tech Lead / Especialista I" />
-  <img src="https://img.shields.io/badge/Company-Grupo%20Botic%C3%A1rio-00a859?style=for-the-badge&logo=bilibili&logoColor=white" alt="Grupo Boticário" />
-  <img src="https://img.shields.io/badge/Location-Brazil-FFD700?style=for-the-badge&logo=google-maps&logoColor=black" alt="Brazil" />
+  <img src="https://img.shields.io/badge/Seniority-Tech%20Lead%20%7C%20Especialista%20I-blueviolet?style=for-the-badge&logo=gitbook&logoColor=white" alt="Tech Lead / Especialista" />
+  <img src="https://img.shields.io/badge/Main%20Stack-Java%20%7C%20Kotlin%20%7C%20Spring%20%7C%20Flutter-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Main Stack" />
+  <img src="https://img.shields.io/badge/Location-Rio%20de%20Janeiro%2C%20Brazil-FFD700?style=for-the-badge&logo=google-maps&logoColor=black" alt="Rio de Janeiro, Brazil" />
 </div>
 
 ---
 
 ### 🚀 Sobre Mim
 
-Sou um profissional apaixonado por tecnologia, arquitetura de software e liderança técnica, atualmente atuando no **Grupo Boticário**. Minha jornada na engenharia de software é marcada por uma evolução contínua, tendo ingressado como **Desenvolvedor III** e, através de entregas consistentes, impacto técnico e desenvolvimento de *soft skills*, fui promovido a **Especialista I** e assumi a responsabilidade de atuar como **Tech Lead**.
+Com **mais de 19 anos de experiência** em Engenharia e Desenvolvimento de Sistemas, sou um **Tech Lead** e **Engenheiro Backend Especialista** focado em criar soluções resilientes de alta disponibilidade e grande escala. 
 
-Atualmente, sou focado em liderar equipes técnicas de alta performance e atuar como **especialista no produto de abastecimento de franqueados**, desenhando e garantindo a resiliência e a evolução das jornadas estratégicas cruciais para o ecossistema de negócios do Grupo Boticário.
+Minha expertise se concentra no ecossistema **Java/Kotlin (Spring Boot)** e no desenvolvimento mobile multiplataforma de alta performance com **Flutter**. Tenho uma forte abordagem orientada a produto, atuando na ponte entre dores de negócio, arquitetura técnica e liderança de pessoas. 
 
----
-
-### 🛠️ O que eu faço no dia a dia
-
-* **Liderança Técnica & Mentoria:** Condução técnica do time (*Tech Lead*), promovendo boas práticas de engenharia, arquitetura limpa, segurança e alta disponibilidade, além de apoiar o crescimento de outros desenvolvedores.
-* **Especialista de Negócio & Produto:** Especialista nas jornadas e fluxos do produto de **abastecimento de franqueados**, garantindo que as soluções técnicas estejam perfeitamente alinhadas aos objetivos estratégicos de negócio.
-* **Desenho de Soluções Resilientes:** Arquitetura e desenvolvimento de microsserviços robustos, APIs de alta performance, integrações complexas e processos assíncronos que sustentam a operação em escala da empresa.
-* **Evolução de Soft Skills:** Foco contínuo em comunicação clara, facilitação de discussões técnicas complexas, resolução de problemas de forma colaborativa e alinhamento com stakeholders de tecnologia e produto.
+Recentemente, fiz parte do time do **Grupo Boticário** como **Desenvolvedor Backend Especialista I**, atuando estrategicamente no ecossistema de abastecimento de franqueados, otimizando jornadas de alta criticidade, liderando iniciativas de Discovery técnico-funcional e colaborando lado a lado com stakeholders e Product Managers.
 
 ---
 
-### 💻 Stack Tecnológica & Ferramentas
+### 💻 Meu Arsenal Técnico (Tech Stack)
 
-Aqui estão algumas das tecnologias e ferramentas com as quais tenho experiência prática e sólida no meu dia a dia:
-
-<div align="center">
-  <!-- Backend & Core Languages -->
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <br/>
-  <!-- Cloud, Architecture & DevOps -->
-  <img src="https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <br/>
-  <!-- Methodologies & Tools -->
-  <img src="https://img.shields.io/badge/Scrum-C40754?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Scrum" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-</div>
+<table>
+  <tr>
+    <td align="center" width="25%"><strong>Backend Core</strong></td>
+    <td align="center" width="25%"><strong>Mobile & Front</strong></td>
+    <td align="center" width="25%"><strong>Arquitetura & DevOps</strong></td>
+    <td align="center" width="25%"><strong>Bancos de Dados</strong></td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <ul>
+        <li>Java / Kotlin</li>
+        <li>Spring Boot / Spring MVC</li>
+        <li>Groovy / Gradle / Maven</li>
+        <li>EJB / JPA / Hibernate</li>
+        <li>APIs RESTful / SOAP</li>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li>Flutter (Dart)</li>
+        <li>React / Node.js</li>
+        <li>Ionic / Angular</li>
+        <li>TypeScript / JavaScript</li>
+        <li>HTML5 / CSS3 / Bootstrap</li>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li>Docker / Kubernetes</li>
+        <li>Apache Kafka / RabbitMQ</li>
+        <li>Amazon AWS / GCP</li>
+        <li>CI/CD (GitHub, GitLab, Jenkins)</li>
+        <li>C4 Model / SDD / UML</li>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li>PostgreSQL</li>
+        <li>MongoDB</li>
+        <li>Oracle / IBM DB2</li>
+        <li>MySQL / SQL Server</li>
+        <li>IBM Informix</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📈 Estatísticas do GitHub
+### 📈 Experiências de Destaque
+
+* **Grupo Boticário (06/2024 - 06/2026)**
+  * **Dev Especialista I:** Ponto focal no ecossistema crítico de abastecimento de franqueados. Tradução de requisitos estratégicos em arquitetura técnica resiliente, liderança técnica de squads e contribuição ativa no discovery e priorização orientada a valor.
+  * **Dev Backend III:** Atuação autônoma no desenho de microsserviços modernos, APIs escaláveis e fluxos assíncronos orientados a eventos usando Kotlin, Java e Apache Kafka.
+* **Sankhya Gestão de Negócios (10/2021 - 04/2023) — Tech Lead**
+  * Detalhamento e quebra técnica de histórias complexas em subtarefas simples de implementar.
+  * Revisão detalhada de código (*code reviews*) mitigando débitos técnicos e elevando a qualidade das entregas.
+  * Condução de ritos ágeis (Scrum/Kanban) e mentorias técnicas para disseminação de boas práticas.
+* **Dexian, Atos, Wipro, TIVIT & Capgemini**
+  * Sólida bagagem atuando como Especialista e Consultor Sênior em grandes players do mercado nacional e internacional, desenvolvendo e sustentando sistemas altamente transacionais nas áreas hospitalar, logística, administrativa e de seguros.
+
+---
+
+### 🛠️ Projetos e Certificações Recentes
+
+* **Mensageria com Apache Kafka:** Desenvolvimento de fluxos escaláveis orientados a eventos.
+* **Arquitetura Flux & Redux no React:** Implementações robustas para interfaces web modernas.
+* **Desenvolvimento Mobile com Flutter & Ionic:** Construção de aplicações multiplataforma fluidas.
+
+---
+
+### 📫 Conecte-se Comigo!
+
+Estou sempre aberto a novos desafios técnicos, troca de experiências sobre liderança, arquitetura ágil e novos horizontes tecnológicos.
+
+* 🌐 **Portfólio Pessoal:** [sincrock.com](http://www.sincrock.com)
+* 💼 **LinkedIn:** [linkedin.com/in/sincrock](https://www.linkedin.com/in/sincrock)
+* 📧 **E-mail:** [sincrock@gmail.com](mailto:sincrock@gmail.com)
+* 📞 **WhatsApp:** [+55 21 98080-9040](https://wa.me/5521980809040)
+* 📍 **Localização:** Rio de Janeiro, Brasil 🇧🇷
+
+---
+
+### 📊 Minhas Atividades no GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sincrock&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Sincrock" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sincrock&layout=compact&theme=radical" alt="Linguagens mais utilizadas por Sincrock" />
+  <!-- Estatísticas Gerais (Usando o servidor estável e rápido do Anurag Hazra master branch) -->
+  <img height="180em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=sincrock&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Rodrigo" />
+  <!-- Linguagens mais utilizadas (Usando o mesmo servidor estável) -->
+  <img height="180em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=sincrock&layout=compact&theme=radical" alt="Linguagens mais utilizadas por Rodrigo" />
 </div>
+
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=sincrock&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="180em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=sincrock&layout=compact&theme=radical" alt="Linguagens mais utilizadas" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sincrock&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Rodrigo" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sincrock&layout=compact&theme=radical" alt="Linguagens mais utilizadas por Rodrigo" />
 </div>
+
 <div align="center">
   <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sincrock&theme=radical" alt="GitHub Streak" />
 </div>
 
 ---
 
-### 📫 Conecte-se Comigo
-
-Gosto sempre de trocar ideias sobre desenvolvimento de software, arquitetura de sistemas, desafios de liderança e metodologias ágeis!
-
-* 💼 **LinkedIn:** [linkedin.com/in/sincrock](https://www.linkedin.com/in/sincrock)
-* 📧 **E-mail:** [sincrock@example.com](mailto:sincrock@example.com) *(Fique à vontade para atualizar com seu e-mail real!)*
-
----
-
 <div align="center">
-  <sub>Criado com carinho e focado no crescimento constante. 🚀</sub>
+  <sub>Criando estrategicamente para demonstrar maturidade técnica e impacto de negócio. 🚀</sub>
 </div>
