@@ -62,7 +62,7 @@ Aqui estão algumas das tecnologias e ferramentas com as quais tenho experiênci
   <img height="180em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=sincrock&layout=compact&theme=radical" alt="Linguagens mais utilizadas" />
 </div>
 <div align="center">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO_AQUI&theme=radical" alt="GitHub Streak" />
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sincrock&theme=radical" alt="GitHub Streak" />
 </div>
 
 ---
