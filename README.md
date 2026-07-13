@@ -106,17 +106,27 @@ Estou sempre aberto a novos desafios técnicos, troca de experiências sobre lid
 ### 📊 Minhas Atividades no GitHub
 
 <div align="center">
-  <!-- Troféus no topo para engajamento visual -->
+  <!-- Cartão de Troféus-->
   <img src="https://github-profile-trophy.vercel.app/?username=sincrock&theme=radical&column=4&margin-w=15" alt="Troféus do GitHub" />
   <br/><br/>
 
   <!-- Bloco de Métricas Principais lado a lado -->
   <img height="180em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=sincrock&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas Gerais" />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sincrock&theme=radical" alt="Sequência de Commits" />
-  
   <br/><br/>
+
+  <!-- 1. Seu cartão de Streak (que está 100% funcional) -->
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sincrock&theme=radical" alt="Sequência de Commits" />
+  <br/><br/>
+
   <!-- Linguagens mais utilizadas abaixo ocupando o centro -->
   <img width="65%" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=sincrock&layout=compact&theme=radical&hide_long_generated=true" alt="Linguagens mais utilizadas" />
+  <br/><br/>
+
+  <!-- 3. Gráfico de Atividades Semanal (Alternativa excelente e leve ao readme-stats) -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sincrock&theme=react-dark&bg_color=1a1a1a&hide_border=true" width="85%" alt="Gráfico de Atividade" />
+  <br/><br/>
+
+  <img src="https://kazzkiq-github-contributions-api.vercel.app/api/v1/sincrock/web-dark" width="85%" alt="Contribuições do Último Ano" />
 </div>
 
 ---
