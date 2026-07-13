@@ -57,6 +57,13 @@ Aqui estão algumas das tecnologias e ferramentas com as quais tenho experiênci
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sincrock&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Sincrock" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sincrock&layout=compact&theme=radical" alt="Linguagens mais utilizadas por Sincrock" />
 </div>
+<div align="center">
+  <img height="180em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=sincrock&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img height="180em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=sincrock&layout=compact&theme=radical" alt="Linguagens mais utilizadas" />
+</div>
+<div align="center">
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO_AQUI&theme=radical" alt="GitHub Streak" />
+</div>
 
 ---
 
