@@ -106,17 +106,17 @@ Estou sempre aberto a novos desafios técnicos, troca de experiências sobre lid
 ### 📊 Minhas Atividades no GitHub
 
 <div align="center">
-  <!-- Estatísticas Gerais (Usando o servidor estável e rápido do Anurag Hazra master branch) -->
-  <img height="180em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=sincrock&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Rodrigo" />
-  <!-- Linguagens mais utilizadas (Usando o mesmo servidor estável) -->
-  <img height="180em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=sincrock&layout=compact&theme=radical" alt="Linguagens mais utilizadas por Rodrigo" />
+  <!-- Troféus no topo para engajamento visual -->
+  <img src="https://github-profile-trophy.vercel.app/?username=sincrock&theme=radical&column=4&margin-w=15" alt="Troféus do GitHub" />
+  <br/><br/>
+
+  <!-- Bloco de Métricas Principais lado a lado -->
+  <img height="180em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=sincrock&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas Gerais" />
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sincrock&theme=radical" alt="Sequência de Commits" />
+  
+  <br/><br/>
+  <!-- Linguagens mais utilizadas abaixo ocupando o centro -->
+  <img width="65%" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=sincrock&layout=compact&theme=radical&hide_long_generated=true" alt="Linguagens mais utilizadas" />
 </div>
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sincrock&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Rodrigo" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sincrock&layout=compact&theme=radical" alt="Linguagens mais utilizadas por Rodrigo" />
-</div>
-
-<div align="center">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sincrock&theme=radical" alt="GitHub Streak" />
-</div>
+---
