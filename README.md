@@ -120,9 +120,3 @@ Estou sempre aberto a novos desafios técnicos, troca de experiências sobre lid
 <div align="center">
   <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sincrock&theme=radical" alt="GitHub Streak" />
 </div>
-
----
-
-<div align="center">
-  <sub>Criando estrategicamente para demonstrar maturidade técnica e impacto de negócio. 🚀</sub>
-</div>
